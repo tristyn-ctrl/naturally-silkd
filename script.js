@@ -67,9 +67,10 @@ if(!response.ok) {
     return;
 }
 
+
 statusText.textContent = "";
  questionBox.textContent = "";
- 
+
 addMessage("bot", data.reply); 
 } catch (error) {  
    statusText.textContent = `Our studio helper cant answer right now. Try again in a minute or call us at 1-800-555-5555.`;
