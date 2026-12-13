@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth scroll-pt-24">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naturally Silk'd</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+</head>
+<body class=" bg-stone-800 text-white-800"> 
+    <header class="sticky top-0 bg-stone-800 text-black-100 px-4 py-4">
+<nav class="flex flex-wrap justify-between items-center gap-3">
+<a href="#" class="text-xl font-bold text-color text-emerald-900">Naturally Silk'd</a>
+<ul class="flex gap-6 text-sm font-medium">
+<li> <a href="#services" class="hover:text-emerald-900">Services</a> </li>
+<li> <a href="#hours" class="hover:text-emerald-900">Hours</a> </li>
+<li> <a href="#location" class="hover:text-emerald-900">Location</a> </li>
+<li> <a href="#chat" class="bg-emerald-900 px-4 py-1 hover:bg-emerald-500 text-stone-900rounded">Ask Me</a> </li>
+</ul>
+
+</nav>
+    </header>
+<main>
+<!-- Hero Section -->
+<section class="bg-emerald-900 text-white py-20 px-4">
+    <div class="text-center">
+<p class="text-emerald-500 uppercase">We welcome all hair textures</p>
+<h1 class="text-4xl md:text-5xl">Come get Naturally Silk'd </h1>
+    <p class="text-emerald-500 mb-8" >We service all ages.</p>
+<a href="#services" class="bg-stone-900 text-emerald-900 px-6 py-3 rounded hover:bg-stone-800">Book Now!</a>
+</div>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+<h2 class="text-2xl text-emerald-500 font-bold mb-8">Our Services</h2>
+<p class="text-emerald-300 mt-2 mb-8 ">Take a look at our range of services designed to meet your unique hair needs.</p>
+x
+
+    <div class="grid grid-cols-1 sm:grid-col-2 lg:grid-cols-3">
+
+        <!-- Service Card 1 -->
+         <article class="bg-emerald-900 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+            <h3 class="text-xl font-semibold mb-4">Silk Press</h3>
+            <p class="text-emerald-300">Experience the smooth, shiny results of our professional silk press treatment.</p>
+        <p>$130.00</p>
+        </article> <br>
+<!-- Service Card 2 -->
+        <article class="bg-emerald-900 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+            <h3 class="text-xl font-semibold mt-2 mb-4">Keratin Treatment</h3>
+            <p class="text-emerald-300">Restore your hair's health and shine with our intensive keratin treatment.</p>
+            <p>$200.00</p>
+        </article><br>
+
+
+<!-- Service Card 3 -->
+        <article class="bg-emerald-900 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+            <h3 class="text-xl font-semibold mt-2 mb-4">Brazilian Blowout</h3>
+            <p class="text-emerald-300">Achieve salon-quality results with our transformative Brazilian Blowout treatment.</p>
+            <p>$180.00</p>
+        </article>
+        </div>
+</section>
+<!-- Hours and LocationSection -->
+<section class="py-16 px-4">
+    <div class="mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+<!-- Hours -->
+        <article id="hours" class="bg-emerald-900 p-8 rounded-xl shadow-lg">
+<h2 class="text-2xl font-bold text-emerald-500">Salon Hours</h2><br>
+<ul>
+    <li>Tuesday - Friday: <strong>  9:00 AM - 4:00 PM </strong></li>
+    <li>Saturday: <strong> 10:00 AM - 3:00 PM </strong></li>
+    <li><strong> Sunday and Monday Closed</strong><li>
+</ul>
+        </article>
+<!-- Location -->
+        <article id="location" class="bg-emerald-900 p-8 rounded-xl shadow-lg">
+           <h2 class="text-2xl font-bold text-emerald-500">Salon Location</h2><br>
+            <p class="text-emerald-300">1023 Nostrand Avenue, Brooklyn, NY 11225</p>
+            <p class="text-emerald-300">917-555-5555</p>
+    </article>
+</div>
+</section>
+
+
+<!-- Chat Section -->
+<section id="chat" class="py-16 px-4">
+    <div class="bg-white rounded-2xl shadow-lg border border-emerald-800">
+<div class="bg-stone-500 text-emerald-300 px-6 py-4">
+    <h2 class="text-lg font-bold text-emerald-300"> Ask our AI helper</h2>
+<p class="text-sm text-emerald-300">How can I assist you today?</p>
+</div>
+
+<div class="py-6 ">
+    <div id="messages" class=""></div>
+
+<div id="status"></div>
+
+<div class="flex-gap-3"> 
+
+    <input type="text" id="question" 
+    placeholder="Ask me anything Silk'd." 
+    class="flex-1 rounded-lg border border-emerald-800 py-2.5 px-4 text-sm "> 
+</div>
+
+<button id="ask-btn" class="bg-emerald-300 text-white rounded-lg hover:bg-emerald-500 p-5">Send</button>
+</div>
+    </div>
+</section>
+</main>
+
+<footer class="bg-stone-500 text-emerald-300 text-center py-6 text-sm">
+    <p>&copy; 2026 Naturally Silk'd. Capstone Level 2</p>
+</footer>
+<script src="script.js"></script> 
+</body>
+</html>
