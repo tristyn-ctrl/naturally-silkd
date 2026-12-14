@@ -1,5 +1,7 @@
-const proxyUrl = "https://proxy-key-89hr.onrender.com/chat"; //proxy URL 
+//proxy URL 
+const proxyUrl = "https://proxy-key-89hr.onrender.com/chat";  
 
+//Rules for ChatBot
 const systemPrompt = `You are the friendly helper on the website of Naturally Silk'd, a natural hair care salon in Brooklyn, New York.
     Only answer questions about Naturally Silk'd, using ONLY the facts below.
     If a question is about anything else, politely say no and point them back: 
@@ -21,30 +23,39 @@ Phone: 917-555-5555
 How to Book an appointment: call Us or come into the salon if your in the neighborhood.
 `;
 
+//HTML Elements 
 const questionBox = document.getElementById("question");
 const askBtn = document.getElementById("ask-btn");
 const messages = document.getElementById("messages");
 const statusText = document.getElementById("status");
  
 //chat box messages chat vs potential client (ml & mr)
+// call in the AskUs function for the user question then the bot replies
 function addMessage(who, text) {
+    //Creates a paragraph and saves it in a variable
     const bubble = document.createElement("p");
+    //injects user question or bots reply
      bubble.textContent = text;
+     //Checks if who parameter is you, adds specific classes according to who
 if (who === "you") {
     bubble.className = "ml-auto w-fit max-w[80%] bg-emerald-900 text-white rounded-lg px-3 py-2 text-sm"; 
 } else {
     bubble.className = "mr-auto w-fit max-w[80%] bg-emerald-300 text-white rounded-lg px-3 py-2 text-sm"; 
 }
+//Adds bubble to messages div
 messages.appendChild(bubble);
 }
-
+//Async function the posts the request to the proxy-key on render
 async function askUs() {
+    //gets value from input and trims out spaces
     const question = questionBox.value.trim();
 
+    //checks if input box is empty when clicking ask button
     if(question === "") {
         statusText.textContent = "Type a question first...";
         return;
     }
+    //
     addMessage("you", question);
      questionBox.value = "";
    
