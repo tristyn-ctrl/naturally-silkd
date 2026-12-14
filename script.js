@@ -23,51 +23,11 @@ Phone: 917-555-5555
 How to Book an appointment: call Us or come into the salon if your in the neighborhood.
 `;
 
-const services = [
-    {
-        name:"Silk Press",
-        description: "Experience the smooth, shiny results of our professional silk press treatment.",
-        price:"130.00"
-    },
-    {
-         name:"Keratin Treatment",
-        description: "Restore your hair's health and shine with our intensive keratin treatment",
-        price:"200.00"
-    },
-    {
-         name:"Brazilian Blowout",
-        description: "Achieve salon-quality results with our transformative Brazilian Blowout treatment.",
-        price:"180.00"
-    }
-]
-const cardContainer = document.getElementById("card-container");
-
-services.forEach(service=> {
-    const article = document.createElement("article");
-    article.className = "bg-emerald-900 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300";
-
-const header = document.createElement("h3");
-header.className = "text-xl font-semibold mt-2 mb-4";
-header.textContent = service.name;
-
-const description = document.createElement("p");
-description.className = "text-emerald-300";
-description.textContent = service.description;
-
-const price = document.createElement("p");
-price.textContent = service.price;
-
-article.append(header,description,price);
-
-cardContainer.appendChild(article);
-})
-
 //HTML Elements 
 const questionBox = document.getElementById("question");
 const askBtn = document.getElementById("ask-btn");
 const messages = document.getElementById("messages");
 const statusText = document.getElementById("status");
-const services
  
 //chat box messages chat vs potential client (ml & mr)
 // call in the AskUs function for the user question then the bot replies
@@ -95,7 +55,7 @@ async function askUs() {
         statusText.textContent = "Type a question first...";
         return;
     }
-    //
+    
     addMessage("you", question);
      questionBox.value = "";
    
@@ -129,3 +89,50 @@ addMessage("bot", data.reply);
 }
 
 askBtn.addEventListener("click", askUs);
+
+//Challenge A - Service build with JS
+const services = [
+    { name:"Silk Press",
+        description: "Experience the smooth, shiny results of our professional silk press treatment.",
+        price:"130.00"
+    },
+    { name:"Keratin Treatment",
+        description: "Restore your hair's health and shine with our intensive keratin treatment",
+        price:"200.00"
+    },
+    { name:"Brazilian Blowout",
+        description: "Achieve salon-quality results with our transformative Brazilian Blowout treatment.",
+        price:"180.00"
+    }
+]
+const serviceGrid = document.getElementById("service-grid");
+
+
+
+//function showServices(list) {
+serviceGrid.textContent = "";
+list.forEach(function (service) {
+    const card = document.createElement("article");
+    card.className = "bg-emerald-900 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300";
+
+const header = document.createElement("h3");
+header.className = "text-xl font-semibold mt-2 mb-4";
+header.textContent = service.name;
+
+const description = document.createElement("p");
+description.className = "text-emerald-300";
+description.textContent = service.description;
+
+const price = document.createElement("p");
+price.textContent = service.price;
+price.className = 
+
+card.appendChild(article);
+card.appendChild(header);
+card.appendChild(description);
+card.appendChild(price);
+serviceGrid.appendChild(card);
+});
+}
+
+showServices(services);
