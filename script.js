@@ -43,7 +43,7 @@ if (who === "you") {
     bubble.className = "mr-auto w-fit max-w[80%] bg-emerald-300 text-white rounded-lg px-3 py-2 text-sm"; 
 }
 //Adds bubble to messages div
-messages.appendChild(bubble);
+messages.appendChild(bubble); 
 }
 //Async function the posts the request to the proxy-key on render
 async function askUs() {
