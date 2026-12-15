@@ -119,14 +119,14 @@ list.forEach(function (service) {
 
 const header = document.createElement("h3");
 header.className = "text-xl font-semibold mt-2 mb-4";
-header.textContent = services.name;
+header.textContent = service.name;
 
 const description = document.createElement("p");
 description.className = "text-emerald-300";
-description.textContent = services.description;
+description.textContent = service.description;
 
 const price = document.createElement("p");
-price.textContent = services.price;
+price.textContent = service.price;
 
 
 card.appendChild(header);
