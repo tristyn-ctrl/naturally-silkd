@@ -92,24 +92,26 @@ askBtn.addEventListener("click", askUs);
 
 //Challenge A - Service build with JS
 const services = [
-    { name:"Silk Press",
+    { name: "Silk Press",
         description: "Experience the smooth, shiny results of our professional silk press treatment.",
-        price:"130.00"
+        price: "130.00"
     },
-    { name:"Keratin Treatment",
-        description: "Restore your hair's health and shine with our intensive keratin treatment",
-        price:"200.00"
+    { name: "Keratin Treatment",
+        description: "Restore your hair's health and shine with our intensive keratin treatment.",
+        price: "200.00"
     },
-    { name:"Brazilian Blowout",
+    { name: "Brazilian Blowout",
         description: "Achieve salon-quality results with our transformative Brazilian Blowout treatment.",
-        price:"180.00"
+        price: "180.00"
     }
-]
+];
+
 const serviceGrid = document.getElementById("service-grid");
 
 
 
-//function showServices(list) {
+function showServices(list) {
+
 serviceGrid.textContent = "";
 list.forEach(function (service) {
     const card = document.createElement("article");
@@ -117,17 +119,16 @@ list.forEach(function (service) {
 
 const header = document.createElement("h3");
 header.className = "text-xl font-semibold mt-2 mb-4";
-header.textContent = service.name;
+header.textContent = services.name;
 
 const description = document.createElement("p");
 description.className = "text-emerald-300";
-description.textContent = service.description;
+description.textContent = services.description;
 
 const price = document.createElement("p");
-price.textContent = service.price;
-price.className = 
+price.textContent = services.price;
 
-card.appendChild(article);
+
 card.appendChild(header);
 card.appendChild(description);
 card.appendChild(price);
